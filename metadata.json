@@ -1,0 +1,7 @@
+{
+  "name": "James Barberia Studio",
+  "description": "Premium Barber Shop booking platform in Santurtzi, featuring a classic black, white, and orange aesthetic with seamless appointment scheduling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
